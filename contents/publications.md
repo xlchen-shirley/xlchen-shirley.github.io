@@ -1,14 +1,23 @@
 #### Published
 
-- <strong>S. Li</strong>*, X. Yang, S. M. Mousavi, A. Cao, K. Fan, Y. Liu, C. Wang, and Q. Niu (2026). Learning Earthquake Wave Arrival Time Picking from Labels with Inaccuracies. <strong>Scientific Reports</strong>. [[Paper]](https://doi.org/10.1038/s41598-026-57601-3) [[Code]](https://github.com/senli1073/LaNCor)
+- <strong>X. Chen</strong>, X. Li, W. Sun, W. Zhang, C. Tian, and W. Liu (2026). Asymmetric Invertible Disentanglement for Image Deraining. <strong>IEEE Transactions on Image Processing (TIP)</strong>, 35, 9488–9502. (IF: 15.3, 中科院SCI一区TOP, CCF A类期刊)
 
-- X. Yang, <strong>S. Li</strong>, A. Cao*, C. Wang*, Y. Liu, X. Bai, and Q. Niu (2024). Deep Transfer Learning for P-wave Arrival Identification and Automatic Seismic Source Location in Underground Mines. <strong>International Journal of Rock Mechanics and Mining Sciences</strong>. [[Paper]](https://doi.org/10.1016/j.ijrmms.2024.105888)
+- W. Sun, X. Gao, H. Li, Y. Zhao, <strong>X. Chen</strong> (唯一通讯), Z. Hou, and Y. Zhang (2026). IRCDG: Adaptive All-in-One Image Restoration via Component-Divided Guidance. <strong>Pattern Recognition (PR)</strong>, 180, 114488. (IF: 9.2, 中科院SCI一区TOP)
 
-- <strong>S. Li</strong>, X. Yang*, A. Cao*, C. Wang, Y. Liu, Y. Liu, and Q. Niu (2024). SeisT: A Foundational Deep-Learning Model for Earthquake Monitoring Tasks. <strong>IEEE Transactions on Geoscience and Remote Sensing</strong>. [[Paper]](https://doi.org/10.1109/TGRS.2024.3371503) [[Code]](https://github.com/senli1073/SeisT)
+- <strong>X. Chen</strong>, X. Zhou, W. Sun, and Y. Zhang (2024). Image Deraining via Invertible Disentangled Representations. <strong>Engineering Applications of Artificial Intelligence</strong>, 137, 109207. (IF: 7.5, 中科院SCI一区TOP)
 
-- A. Cao, X. Yang, C. Wang*, <strong>S. Li</strong>, Y. Liu, L. Dou, and Q. Niu (2023). High-Precision Phase Picking and Automatic Source Locating Method for Seismicity in Mines Based on Deep Transfer Learning. <strong>Journal of China Coal Society</strong>. [[Paper]](https://doi.org/10.13225/j.cnki.jccs.2023.0095)
+- <strong>X. Chen</strong>, Y. Zhu, W. Liu, J. Sun, and Y. Zhang (2020). Blur Kernel Estimation of Noisy-Blurred Image via Dynamic Structure Prior. <strong>Neurocomputing</strong>, 403, 268–281. (IF: 5.5, 中科院SCI二区TOP)
 
-- A. Cao, Y. Liu, X. Yang*, <strong>S. Li</strong>, C. Wang, X. Bai, and Y. Liu (2022). Physical Index and Data Fusion-Driven Method for Coal Burst Prediction in Time Sequence. <strong>Journal of China Coal Society</strong>. [[Paper]](https://doi.org/10.13225/j.cnki.jccs.2022.0680)
+- <strong>X. Chen</strong>, H. Chen, Q. Gao, W. Zhang, C. Ding, W. Sun, and Y. Zhang (2025). Instance-Aware Encoder for Complementary Information Maximization in Self-Supervised Infrared and Visible Image Fusion. <strong>IEEE Transactions on Geoscience and Remote Sensing (TGRS)</strong>, 63, 9488–9502. (IF: 9.1, 中科院SCI一区TOP)
 
-- X. Yang, X. Yu, C. Zhang, <strong>S. Li</strong>, and Q. Niu (2021). MineGPS: Battery-Free Localization Base Station for Coal Mine Environment. <strong>IEEE Communications Letters</strong>. [[Paper]](https://doi.org/10.1109/LCOMM.2021.3081593)
+- W. Zhang, X. Shi, H. Ning, <strong>X. Chen</strong>, H. Zhang, and X. Lu (2026). Multispace Distillation-Guided Teacher–Student Framework for Remote Sensing Change Detection. <strong>IEEE Transactions on Geoscience and Remote Sensing (TGRS)</strong>, 63, 5650918. (IF: 9.1, 中科院SCI一区TOP)
 
+- <strong>X. Chen</strong>, Y. Zhu, and Y. Zhang (2021). Adversarial Learning with Collaborative Attention for Facial Makeup Removal. <strong>Neurocomputing</strong>, 434, 249–260. (IF: 5.5, 中科院SCI二区TOP)
+
+- 孙巍, 王乾宙, <strong>陈雪凌</strong>, 丁晨, 闫庆森, 张磊, 张艳宁 (2025). 真实场景下图像超分辨技术现状与趋势. <strong>中国图像图形学报</strong>.
+
+- <strong>X. Chen</strong>, Q. Gao, H. Chen, W. Sun, X. Yang, and Y. Zhang (2026). PAMFuse: Progressive Attention Mechanism for Infrared and Visible Image Fusion. <strong>Pattern Recognition</strong>, 115332. (IF: 9.1, 中科院SCI一区TOP)
+
+- Z. Yang, Y. Zhu, <strong>X. Chen</strong> (唯一通讯), W. Liu, and H. Xu (2026). Physics-Based Dynamic Filtering with Diffusion Priors for Image Deblurring. In <strong>ACM International Conference on Multimedia</strong>, 13463–13472. (CCF A类会议)
+
+- W. Zhang, B. Zhang, F. Xie, H. Ning, <strong>X. Chen</strong>, and X. Lu (2026). Geometric-Aware Spatio-Frequency Interaction Network for Dual-Modal Anti-UAV Detection. <strong>IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing</strong>, 20, 2063–2077.
